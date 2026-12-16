@@ -37,6 +37,7 @@ export default function Base({
   return (
     <>
       <title>{title}</title>
+      <GoogleAnalytics />
       <meta name="description" content={description} />
       <link rel="canonical" href={canonical} />
       <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -54,7 +55,6 @@ export default function Base({
       {storeBadge && <StoreCard />}
       {analytics && <Analytics />}
       {analytics && <SpeedInsights />}
-      <GoogleAnalytics />
     </>
   );
 }

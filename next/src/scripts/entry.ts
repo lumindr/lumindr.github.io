@@ -9,3 +9,4 @@
 import "./fx/topbar";
 import "./reveal";
 import "./fx/contact";
+import "./fx/project-links";

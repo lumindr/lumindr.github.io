@@ -22,11 +22,11 @@ export default function Principles() {
                 </div>
                 <p className="game-description">{game.description}</p>
                 <div className="game-actions">
-                  <a className="game-action game-action-primary" href={game.gameUrl} target="_blank" rel="noopener noreferrer">
+                  <a className="game-action game-action-primary" href={game.gameUrl} target="_blank" rel="noopener noreferrer" data-project-link="play">
                     <span>게임 플레이</span>
                     <Icon name="arrow-up-right" size={20} />
                   </a>
-                  <a className="game-action game-action-secondary" href={game.detailsUrl} target="_blank" rel="noopener noreferrer">
+                  <a className="game-action game-action-secondary" href={game.detailsUrl} target="_blank" rel="noopener noreferrer" data-project-link="details">
                     <span>자세한 설명 보기</span>
                     <Icon name="arrow-up-right" size={20} />
                   </a>
