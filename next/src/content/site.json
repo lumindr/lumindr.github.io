@@ -7,11 +7,11 @@
   "nav": [
     { "label": "Home", "href": "/" },
     { "label": "About", "href": "/#about-alt" },
-    { "label": "contact us", "href": "/#contact" }
+    { "label": "Contact Us", "href": "/#contact" }
   ],
   "footerNav": [
     { "label": "About", "href": "/#about-alt" },
-    { "label": "contact us", "href": "/#contact" }
+    { "label": "Contact Us", "href": "/#contact" }
   ],
   "about": {
     "headline": "게임을 즐기며 실력을 키워 프로게이머를 꿈꿉니다.",
@@ -46,8 +46,8 @@
     {
       "title": "Infinity Wave",
       "category": "웹게임",
-      "image": "/assets/infinity-wave-gameplay.webp",
-      "alt": "Infinity Wave에서 웨이브가 가시와 톱날 사이를 지나가는 플레이 화면",
+      "image": "/assets/infinity-wave-536m.webp",
+      "alt": "Infinity Wave에서 536m를 이동해 가시와 톱날을 피하는 플레이 화면",
       "description": "웨이브를 위아래로 조종해 가시와 톱날을 피하는 무한 진행형 2D 아케이드 게임입니다. 일반 모드와 하드 모드에서 각각 최고 이동 거리에 도전할 수 있습니다.",
       "tags": ["아케이드", "무한 진행", "2D"],
       "gameUrl": "https://lumindr.github.io/Infinity-Wave/",
