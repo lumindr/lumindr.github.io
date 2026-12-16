@@ -42,6 +42,16 @@
       "tags": ["아케이드", "생존", "2D"],
       "gameUrl": "https://lumindr.github.io/Poop-Dodge/",
       "detailsUrl": "https://github.com/lumindr/Poop-Dodge"
+    },
+    {
+      "title": "Infinity Wave",
+      "category": "웹게임",
+      "image": "/assets/infinity-wave.webp",
+      "alt": "Infinity Wave의 일반·하드 모드 선택 화면",
+      "description": "웨이브를 위아래로 조종해 가시와 톱날을 피하는 무한 진행형 2D 아케이드 게임입니다. 일반 모드와 하드 모드에서 각각 최고 이동 거리에 도전할 수 있습니다.",
+      "tags": ["아케이드", "무한 진행", "2D"],
+      "gameUrl": "https://lumindr.github.io/Infinity-Wave/",
+      "detailsUrl": "https://github.com/lumindr/Infinity-Wave#readme"
     }
   ],
   "ticker": "DESIGN · MOTION · CODE · AND EVERYTHING IN BETWEEN",
