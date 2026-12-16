@@ -7,11 +7,11 @@
   "nav": [
     { "label": "Home", "href": "/" },
     { "label": "About", "href": "/#about-alt" },
-    { "label": "Contact me", "href": "/#contact" }
+    { "label": "contact us", "href": "/#contact" }
   ],
   "footerNav": [
     { "label": "About", "href": "/#about-alt" },
-    { "label": "Contact me", "href": "/#contact" }
+    { "label": "contact us", "href": "/#contact" }
   ],
   "about": {
     "headline": "게임을 즐기며 실력을 키워 프로게이머를 꿈꿉니다.",
